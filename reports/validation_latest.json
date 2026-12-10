@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T04:59:06.003702",
+  "timestamp": "2026-12-10T08:58:45.532581",
   "summary": {
     "total": 890,
     "passed": 885,
@@ -80,26 +80,6 @@
     {
       "check": "モデルファイルが空でない: isolation_forest.pkl",
       "status": "PASS",
-      "detail": "ファイルサイズ=2049705bytes"
-    },
-    {
-      "check": "モデルファイルが空でない: scaler.pkl",
-      "status": "PASS",
-      "detail": "ファイルサイズ=1607bytes"
-    },
-    {
-      "check": "モデルファイルが空でない: one_class_svm.pkl",
-      "status": "PASS",
-      "detail": "ファイルサイズ=5055bytes"
-    },
-    {
-      "check": "モデルファイルが空でない: lof.pkl",
-      "status": "PASS",
-      "detail": "ファイルサイズ=73166bytes"
-    },
-    {
-      "check": "モデルファイルが空でない: isolation_forest.pkl",
-      "status": "PASS",
       "detail": "ファイルサイズ=1609353bytes"
     },
     {
@@ -111,6 +91,26 @@
       "check": "モデルファイルが空でない: one_class_svm.pkl",
       "status": "PASS",
       "detail": "ファイルサイズ=3615bytes"
+    },
+    {
+      "check": "モデルファイルが空でない: lof.pkl",
+      "status": "PASS",
+      "detail": "ファイルサイズ=73166bytes"
+    },
+    {
+      "check": "モデルファイルが空でない: isolation_forest.pkl",
+      "status": "PASS",
+      "detail": "ファイルサイズ=2049705bytes"
+    },
+    {
+      "check": "モデルファイルが空でない: scaler.pkl",
+      "status": "PASS",
+      "detail": "ファイルサイズ=1607bytes"
+    },
+    {
+      "check": "モデルファイルが空でない: one_class_svm.pkl",
+      "status": "PASS",
+      "detail": "ファイルサイズ=5055bytes"
     },
     {
       "check": "個別モデルが存在",
